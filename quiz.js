@@ -1,4 +1,4 @@
-import {questions} from './questions.js?v=mc5';
+import {questions} from './questions.js?v=mc6';
 const $ = (id) => document.getElementById(id);
 const byId = Object.fromEntries(questions.map(q => [q.id, q]));
 const key = 'svt5-muscles-cellules.v1';
@@ -70,7 +70,7 @@ const visuals = {
   exao: ['exao-photo.png', 'Dispositif EXAO : une enceinte transparente reliée à un capteur et à un ordinateur portable'],
   'graphe-o2': ['graphe-o2.png', 'Graphique de la teneur en dioxygène dans l’enceinte en fonction du temps'],
   'graphe-glucose': ['graphe-glucose.png', 'Graphique de la teneur musculaire en glucose de réserve en fonction du temps'],
-  'cellules-complet': ['cellules-complet.png', 'Cellules musculaires observées avant et après un effort au microscope optique'],
+  'cellules-complet': ['cellules-avant-apres.png', 'Cellules musculaires observées au microscope optique : photo 1 avant l’effort, photo 2 après l’effort'],
   schema: ['schema-respiration.png', 'Schéma de la transformation chimique dans la cellule musculaire']
 };
 function showVisual(name) {
