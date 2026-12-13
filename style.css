@@ -55,3 +55,4 @@ progress{width:100%;height:.9rem;accent-color:#24745f;display:block;margin:.36re
 .hotspot img{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
 .hotspot .tap-marker{position:absolute;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;border:4px solid #d92632;background:rgba(217,38,50,.28);box-shadow:0 0 0 2px rgba(255,255,255,.85);pointer-events:none}
 .hotspot .zone-reveal{position:absolute;border:4px solid #1d8a5f;border-radius:10px;background:rgba(29,138,95,.16);pointer-events:none}
+.hotspot.is-static{cursor:default}

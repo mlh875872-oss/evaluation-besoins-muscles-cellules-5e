@@ -1,4 +1,4 @@
-import {questions} from './questions.js?v=mc3';
+import {questions} from './questions.js?v=mc4';
 const $ = (id) => document.getElementById(id);
 const byId = Object.fromEntries(questions.map(q => [q.id, q]));
 const key = 'svt5-muscles-cellules.v1';
@@ -159,15 +159,18 @@ function renderHotspot(q) {
     wrap);
 }
 function revealZone(q) {
-  const wrap = $('fields').querySelector('.hotspot');
-  if (!wrap) return;
   const z = q.zone;
   const reveal = el('div', '', 'zone-reveal');
   reveal.style.left = (z.x * 100) + '%';
   reveal.style.top = (z.y * 100) + '%';
   reveal.style.width = (z.w * 100) + '%';
   reveal.style.height = (z.h * 100) + '%';
-  wrap.append(reveal);
+  const wrap = el('div', '', 'hotspot is-static');
+  const img = el('img'); img.src = `assets/${q.image}`; img.alt = q.alt;
+  wrap.append(img, reveal);
+  const fig = el('figure', '', 'quiz-photo');
+  fig.append(wrap);
+  $('visual').replaceChildren(fig);
 }
 function renderTiles(q) {
   tiles = mixedTiles(expected(q)); selected = [];
