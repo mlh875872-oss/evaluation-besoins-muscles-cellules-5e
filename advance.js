@@ -11,6 +11,7 @@ function answer(q){
   else {const buttons=[...document.querySelectorAll('#fields .tile')];const used=new Set();for(const ch of q.accepted[0]){const idx=buttons.findIndex((b,i)=>!used.has(i)&&b.textContent===(ch===' '?'␣':ch));used.add(idx);buttons[idx].click();}}
 }
 if (!$('start').hidden) $('start').click();
+if (!$('feedback').hidden) { await waitFor(()=>!$('next').disabled, 9000); $('next').click(); await sleep(300); }
 let guard=0;
 while(guard++<30){
   await waitFor(()=>!$('card').hidden&&!$('answer').hidden);

@@ -1,4 +1,4 @@
-import {questions} from './questions.js?v=mc4';
+import {questions} from './questions.js?v=mc5';
 const $ = (id) => document.getElementById(id);
 const byId = Object.fromEntries(questions.map(q => [q.id, q]));
 const key = 'svt5-muscles-cellules.v1';
@@ -105,7 +105,7 @@ function render() {
     $('summary').replaceChildren(heading,
       el('p', `Tu as validé les ${total} questions. Chaque question ratée a ensuite été réussie deux fois de suite.`),
       el('p', `Questions avec une erreur au premier essai : ${errors.length} sur ${total}.`, 'first-score'),
-      el('p', 'Pour vérifier que tu maîtrises le cours, raconte sans regarder la fiche ce que la cellule musculaire reçoit, ce qu’elle fabrique et comment les déchets sont éliminés.'));
+      el('p', 'Pour vérifier que tu maîtrises le cours, raconte sans aide ce que la cellule musculaire reçoit, ce qu’elle fabrique et comment les déchets sont éliminés.'));
     $('summary').hidden = false; focusOn(heading); return;
   }
   const q = byId[record.pending?.id || record.queue[0]];
