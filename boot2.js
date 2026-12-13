@@ -1,0 +1,14 @@
+0;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const r = await fetch('index.html?x=' + Date.now(), {cache:'no-store'});
+let t = await r.text();
+t = t.replace(/<script type="module"[^>]*><\/script>/, '');
+document.open(); document.write(t); document.close();
+await sleep(400);
+await import('./quiz.js?v=mc5');
+const b = document.getElementById('start');
+const label = b.textContent;
+if (!b.hidden) b.click();
+const t0 = Date.now();
+while (document.getElementById('answer').hidden && Date.now()-t0 < 8000) await sleep(150);
+return JSON.stringify({label, prompt: document.getElementById('prompt').textContent.slice(0,70), hasPhoto: !!document.querySelector('#visual img')});
