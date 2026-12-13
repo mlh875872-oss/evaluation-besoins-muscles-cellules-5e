@@ -1,4 +1,5 @@
-const {questions} = await import('./questions.js?v=mc2');
+const v = document.querySelector('script').src.match(/v=(mc\d)/)[1];
+const {questions} = await import('./questions.js?v=' + v);
 const log = [];
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const $ = id => document.getElementById(id);

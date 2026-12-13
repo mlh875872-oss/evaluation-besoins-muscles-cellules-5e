@@ -1,4 +1,4 @@
-import {questions} from './questions.js?v=mc6';
+import {questions} from './questions.js?v=mc7';
 const $ = (id) => document.getElementById(id);
 const byId = Object.fromEntries(questions.map(q => [q.id, q]));
 const key = 'svt5-muscles-cellules.v1';
