@@ -1,4 +1,4 @@
-import {questions} from './questions.js?v=mc7';
+import {questions} from './questions.js?v=mc8';
 const $ = (id) => document.getElementById(id);
 const byId = Object.fromEntries(questions.map(q => [q.id, q]));
 const key = 'svt5-muscles-cellules.v1';
@@ -71,7 +71,7 @@ const visuals = {
   'graphe-o2': ['graphe-o2.png', 'Graphique de la teneur en dioxygène dans l’enceinte en fonction du temps'],
   'graphe-glucose': ['graphe-glucose.png', 'Graphique de la teneur musculaire en glucose de réserve en fonction du temps'],
   'cellules-complet': ['cellules-avant-apres.png', 'Cellules musculaires observées au microscope optique : photo 1 avant l’effort, photo 2 après l’effort'],
-  schema: ['schema-respiration.png', 'Schéma de la transformation chimique dans la cellule musculaire']
+  schema: ['schema-respiration.svg', 'Schéma : la respiration cellulaire utilise nutriments et O₂ pour fabriquer de l’énergie et rejette du CO₂ éliminé par les poumons ; séparément, l’urée vient des protides et est éliminée par les reins.']
 };
 function showVisual(name) {
   const root = $('visual');
